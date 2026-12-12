@@ -132,16 +132,21 @@ h3 { font-size: 1.1rem; margin: 1.2rem 0 0.4rem; }
 /* Titre de thème avec une petite photo à gauche */
 .titre-theme {
   display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 0.7rem;
-  padding: 0.35rem 0.6rem 0.35rem 0.35rem;
+  gap: 0.6rem;
+  padding: 0.3rem 0.6rem 0.3rem 0.3rem;
 }
 .titre-theme img {
-  width: 80px;
-  height: 80px;
-  flex: none;
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0;
+  flex: 0 0 56px;
   object-fit: cover;
 }
+.titre-theme span { flex: 1 1 auto; min-width: 0; }
 
 details {
   border: 1px solid #c9d6ea;
