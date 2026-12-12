@@ -1,0 +1,227 @@
+/* Sécurité informatique – Les bons réflexes
+   Mêmes couleurs que la brochure : bleu foncé #1F3864, bleu clair #DEEAF6.
+   Conçu d'abord pour le téléphone, puis élargi pour l'ordinateur. */
+
+:root {
+  --bleu: #1F3864;
+  --bleu-clair: #DEEAF6;
+  --texte: #1a1a1a;
+  --gris: #595959;
+  --vert: #1e6b35;
+  --rouge: #a4161a;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--texte);
+  background: #fff;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--bleu); }
+
+/* ---------- En-tête et menu ---------- */
+.entete {
+  background: var(--bleu);
+  color: #fff;
+  padding: 0.75rem 1rem;
+}
+.entete .marque {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.menu a {
+  display: block;
+  padding: 0.4rem 0.7rem;
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  font-size: 0.95rem;
+}
+.menu a[aria-current="page"] {
+  background: #fff;
+  color: var(--bleu);
+  font-weight: bold;
+}
+
+/* ---------- Contenu ---------- */
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1, h2, h3 { color: var(--bleu); line-height: 1.25; }
+
+h1 { font-size: 1.6rem; margin: 0.5rem 0 1rem; }
+
+/* Bandeau de titre, comme dans la brochure */
+h2 {
+  font-size: 1.3rem;
+  background: var(--bleu-clair);
+  border-left: 6px solid var(--bleu);
+  padding: 0.3rem 0.6rem;
+  margin: 2rem 0 0.8rem;
+}
+
+h3 { font-size: 1.1rem; margin: 1.2rem 0 0.4rem; }
+
+.titre-accueil {
+  background: var(--bleu);
+  color: #fff;
+  text-align: center;
+  padding: 0.8rem;
+  font-size: 1.6rem;
+}
+
+.auteur { color: var(--bleu); font-weight: bold; }
+
+.boutons {
+  list-style: none;
+  padding: 0;
+  margin: 1.2rem 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.boutons a {
+  display: block;
+  background: var(--bleu);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.8rem 1rem;
+  font-weight: bold;
+}
+.boutons a span { display: block; font-weight: normal; font-size: 0.95rem; }
+
+/* ---------- FAQ ---------- */
+.sommaire-faq { padding-left: 1.2rem; }
+.sommaire-faq li { margin: 0.25rem 0; }
+
+.theme img { margin: 0.4rem 0 0.6rem; }
+
+details {
+  border: 1px solid #c9d6ea;
+  margin: 0.5rem 0;
+  background: #fff;
+}
+summary {
+  cursor: pointer;
+  padding: 0.7rem 0.8rem;
+  font-weight: bold;
+  color: var(--bleu);
+  list-style-position: inside;
+}
+details[open] summary { border-bottom: 1px solid #c9d6ea; }
+details .reponse { padding: 0.2rem 0.9rem 0.6rem; }
+
+.bientot {
+  font-style: italic;
+  color: var(--gris);
+}
+
+.conseil { font-style: italic; }
+.conseil strong { color: var(--bleu); }
+
+/* ---------- En cas de problème ---------- */
+.etapes { padding-left: 1.6rem; }
+.etapes li { margin: 0 0 0.9rem; }
+.etapes strong { display: block; }
+.slogan { color: var(--bleu); font-weight: bold; font-size: 1.2rem; }
+
+/* ---------- Quiz ---------- */
+fieldset {
+  border: 1px solid #c9d6ea;
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.9rem 0.8rem;
+}
+legend { font-weight: bold; color: var(--bleu); padding: 0 0.3rem; }
+.choix label {
+  display: block;
+  padding: 0.55rem 0.4rem;
+  margin: 0.25rem 0;
+  border: 1px solid #e0e6ef;
+  cursor: pointer;
+}
+.choix input { margin-right: 0.5rem; transform: scale(1.2); }
+.choix label.juste { border-color: var(--vert); background: #e6f4ea; }
+.choix label.faux { border-color: var(--rouge); background: #fbe9e9; }
+.correction { margin: 0.5rem 0 0; font-size: 0.98rem; }
+.correction.ok { color: var(--vert); }
+.correction.ko { color: var(--rouge); }
+
+.bouton {
+  font: inherit;
+  font-weight: bold;
+  background: var(--bleu);
+  color: #fff;
+  border: 0;
+  padding: 0.8rem 1.4rem;
+  cursor: pointer;
+  width: 100%;
+}
+.bouton.secondaire { background: #fff; color: var(--bleu); border: 2px solid var(--bleu); margin-top: 0.6rem; }
+
+.score {
+  background: var(--bleu-clair);
+  border-left: 6px solid var(--bleu);
+  padding: 0.8rem 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--bleu);
+}
+
+/* ---------- Contacts ---------- */
+.contact {
+  border: 1px solid #c9d6ea;
+  border-left: 6px solid var(--bleu);
+  padding: 0.6rem 0.9rem;
+  margin: 0.8rem 0;
+}
+.contact h3 { margin-top: 0.2rem; }
+
+/* ---------- Pied de page ---------- */
+.pied {
+  background: #f3f6fb;
+  border-top: 4px solid var(--bleu);
+  margin-top: 2.5rem;
+  padding: 1rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+.pied > div { max-width: 46rem; margin: 0 auto; }
+.pied h2 {
+  font-size: 1rem;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 1rem 0 0.2rem;
+}
+.pied p { margin: 0.2rem 0 0.6rem; }
+.credits { color: var(--gris); font-size: 0.85rem; }
+
+/* ---------- Ordinateur ---------- */
+@media (min-width: 48rem) {
+  .entete { padding: 0.9rem 2rem; }
+  .entete > div { max-width: 46rem; margin: 0 auto; }
+  .boutons { grid-template-columns: 1fr 1fr; }
+  .theme .photo-theme { max-width: 26rem; }
+}
