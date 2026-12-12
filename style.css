@@ -85,13 +85,26 @@ h2 {
 
 h3 { font-size: 1.1rem; margin: 1.2rem 0 0.4rem; }
 
-.titre-accueil {
-  background: var(--bleu);
-  color: #fff;
-  text-align: center;
-  padding: 0.8rem;
-  font-size: 1.6rem;
+/* Titre lu par les lecteurs d'écran, mais pas affiché (il est déjà dans le bandeau du haut) */
+.cache {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
+
+.bouton-pdf {
+  display: block;
+  text-align: center;
+  background: #fff;
+  color: var(--bleu);
+  border: 2px solid var(--bleu);
+  padding: 0.8rem 1rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.bouton-pdf span { display: block; font-weight: normal; font-size: 0.9rem; color: var(--gris); }
 
 .auteur { color: var(--bleu); font-weight: bold; }
 
@@ -116,7 +129,19 @@ h3 { font-size: 1.1rem; margin: 1.2rem 0 0.4rem; }
 .sommaire-faq { padding-left: 1.2rem; }
 .sommaire-faq li { margin: 0.25rem 0; }
 
-.theme img { margin: 0.4rem 0 0.6rem; }
+/* Titre de thème avec une petite photo à gauche */
+.titre-theme {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.35rem 0.6rem 0.35rem 0.35rem;
+}
+.titre-theme img {
+  width: 80px;
+  height: 80px;
+  flex: none;
+  object-fit: cover;
+}
 
 details {
   border: 1px solid #c9d6ea;
@@ -206,22 +231,14 @@ legend { font-weight: bold; color: var(--bleu); padding: 0 0.3rem; }
   padding: 1rem;
   font-size: 0.9rem;
   color: #333;
+  text-align: center;
 }
-.pied > div { max-width: 46rem; margin: 0 auto; }
-.pied h2 {
-  font-size: 1rem;
-  background: none;
-  border: 0;
-  padding: 0;
-  margin: 1rem 0 0.2rem;
-}
-.pied p { margin: 0.2rem 0 0.6rem; }
-.credits { color: var(--gris); font-size: 0.85rem; }
+.pied p { margin: 0; }
+.pied a { display: inline-block; padding: 0.3rem 0.1rem; }
 
 /* ---------- Ordinateur ---------- */
 @media (min-width: 48rem) {
   .entete { padding: 0.9rem 2rem; }
   .entete > div { max-width: 46rem; margin: 0 auto; }
   .boutons { grid-template-columns: 1fr 1fr; }
-  .theme .photo-theme { max-width: 26rem; }
 }
