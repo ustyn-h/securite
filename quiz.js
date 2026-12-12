@@ -44,7 +44,7 @@
     { q: 'Il y a une fuite de données dans l’entreprise. Que faut-il faire ?',
       choix: ['La garder secrète pour éviter les problèmes.', 'Attendre que quelqu’un d’autre la remarque.', 'Ne rien cacher : la fuite est annoncée au PFPDT.'],
       juste: 2,
-      explication: 'Ne cachez rien. Une fuite de données est annoncée au PFPDT (LPD, art. 24). Le service informatique s’en occupe.' }
+      explication: 'Une fuite grave (risque élevé) doit être annoncée au PFPDT (LPD, art. 24). Le service informatique s’en occupe. Ne cachez rien.' }
   ];
 
   var quiz = document.getElementById('quiz');
