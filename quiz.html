@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sécurité informatique – Les bons réflexes. Site d'accompagnement de la brochure (Module 231, EPSIC).">
+<meta name="referrer" content="no-referrer">
+<title>Quiz – Sécurité informatique</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="entete">
+<div>
+<a class="marque" href="index.html">Sécurité informatique – Les bons réflexes</a>
+<nav aria-label="Menu principal">
+<ul class="menu">
+<li><a href="index.html">Accueil</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="probleme.html">En cas de problème</a></li>
+<li><a href="quiz.html" aria-current="page">Quiz</a></li>
+<li><a href="contacts.html">Contacts</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<h1>Quiz : les bons réflexes</h1>
+<p>10 questions. Choisissez une réponse par question, puis touchez « Voir mon score ».</p>
+<div id="quiz">
+<div id="questions"></div>
+<button type="button" class="bouton" id="valider">Voir mon score</button>
+</div>
+<div id="resultat" hidden>
+<p class="score" id="score" tabindex="-1"></p>
+<button type="button" class="bouton secondaire" id="recommencer">Recommencer le quiz</button>
+</div>
+<noscript><p>Le quiz a besoin de JavaScript pour fonctionner.</p></noscript>
+</main>
+
+<footer class="pied">
+<div>
+<h2>Mentions légales</h2>
+<p>Ce site est édité par Ustyn Havryliuk (classe EXPI1A), élève à l’EPSIC. C’est un travail scolaire réalisé dans le cadre du module 231. Il accompagne la brochure « Sécurité informatique – Les bons réflexes ».</p>
+<h2>Clause de non-responsabilité</h2>
+<p>Les informations de ce site sont données à titre indicatif. L’auteur ne peut pas être tenu responsable de leur utilisation. Les liens vers des sites externes sont donnés pour information : l’auteur n’a aucun contrôle sur leur contenu et décline toute responsabilité à leur sujet.</p>
+<h2>Politique de confidentialité</h2>
+<p>Ce site ne collecte aucune donnée personnelle et n’utilise aucun cookie.</p>
+<p class="credits">Crédits photos (Pexels, licence libre) : Eva Bronzini, Alexey Demidov, cottonbro studio, Caleb Oquendo, ready made, Ivo Brasil, panumas nikhomkhai, Maksim Goncharenok, Towfiqu barbhuiya, Lisa Fotios, Vlada Karpovich, Cup of Couple, Letícia Alvares. <a href="credits.html">Liens vers les photos</a></p>
+</div>
+</footer>
+<script src="quiz.js"></script>
+</body>
+</html>
